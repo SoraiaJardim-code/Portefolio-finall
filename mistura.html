@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistura e Masterização</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="mistura.css">
+</head>
+<body>
+
+    <div class="split-page">
+        <header class="top-banner">
+            <nav class="top-nav">
+                <a href="fases.html" class="nav-btn">←</a>
+                <a href="masterizacao.html" class="nav-btn">→</a>
+            </nav>
+
+            <div class="header-content">
+                <h1 class="page-title">MISTURA</h1>
+                <div class="title-divider"></div>
+            </div>
+        </header>
+
+        <!-- Secção Inferior com a Imagem de Fundo (que faltava) -->
+        <section class="bottom-hero">
+            <img src="mesademistura.jpg" alt="Mesa de mistura" class="bg-image">
+            <div class="bg-overlay"></div>
+
+            <div class="content-stack">
+                
+                <!-- 1. Caixa de Vidro com Informações -->
+                <div class="overlay-card info-glass-card">
+                    <p class="mix-main-text">
+                        A <strong>mistura</strong> é a etapa onde todos os instrumentos e vozes gravados são equilibrados em volume, panorâmica, equalização e efeitos para soarem como um todo coeso e envolvente.
+                    </p>
+
+                    <div class="mix-details">
+                        <div class="mix-point">
+                            <strong>Equilíbrio de Volumes:</strong> Define o destaque de cada elemento, garantindo que a voz principal ou o instrumento solista sobressaia sem abafar o resto.
+                        </div>
+                        <div class="mix-point">
+                            <strong>Panorâmica (Stereo):</strong> Posiciona cada som entre a esquerda e a direita para criar largura, clareza e evitar que os instrumentos choquem no centro.
+                        </div>
+                        <div class="mix-point">
+                            <strong>Equalização e Dinâmica:</strong> Limpa frequências indesejadas (EQ) e controla variações bruscas de intensidade (compressão) para dar definição à música.
+                        </div>
+                        <div class="mix-point">
+                            <strong>Profundidade e Ambiente:</strong> Aplica efeitos espaciais como <em>reverb</em> e <em>delay</em> para situar os instrumentos num espaço sonoro tridimensional.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Subtítulo da Mesa -->
+                <div class="sub-header">
+                    <h2 class="sub-title">MESA DE MISTURA<br>INTERATIVA</h2>
+                    <div class="title-divider"></div>
+                </div>
+
+                <!-- 3. Mesa de Mistura Interativa -->
+                <div class="overlay-card mixer-card">
+                    <div class="mixer-topbar">
+                        <button class="master-play-btn" id="masterPlayBtn">▶ INICIAR MISTURA</button>
+                        <span class="mixer-hint" id="mixerStatus">Ajuste os faders abaixo para equilibrar cada instrumento</span>
+                    </div>
+
+                    <div class="mixer-channels">
+                        <div class="channel">
+                            <div class="vu-meter"><div class="vu-fill" id="vu-ritmo"></div></div>
+                            <div class="fader-track">
+                                <input type="range" min="0" max="100" value="80" class="fader" id="vol-ritmo">
+                            </div>
+                            <button class="mute-btn" data-mute="ritmo">MUTE</button>
+                            <span class="channel-name">RITMO</span>
+                        </div>
+
+                        <div class="channel">
+                            <div class="vu-meter"><div class="vu-fill" id="vu-baixo"></div></div>
+                            <div class="fader-track">
+                                <input type="range" min="0" max="100" value="75" class="fader" id="vol-baixo">
+                            </div>
+                            <button class="mute-btn" data-mute="baixo">MUTE</button>
+                            <span class="channel-name">BAIXO</span>
+                        </div>
+
+                        <div class="channel">
+                            <div class="vu-meter"><div class="vu-fill" id="vu-acordes"></div></div>
+                            <div class="fader-track">
+                                <input type="range" min="0" max="100" value="65" class="fader" id="vol-acordes">
+                            </div>
+                            <button class="mute-btn" data-mute="acordes">MUTE</button>
+                            <span class="channel-name">ACORDES</span>
+                        </div>
+
+                        <div class="channel">
+                            <div class="vu-meter"><div class="vu-fill" id="vu-melodia"></div></div>
+                            <div class="fader-track">
+                                <input type="range" min="0" max="100" value="50" class="fader" id="vol-melodia">
+                            </div>
+                            <button class="mute-btn" data-mute="melodia">MUTE</button>
+                            <span class="channel-name">MELODIA</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+         <script src="mistura.js"></script>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtor Engenheiro</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="produtor-engenheiro.css">
+</head>
+<body>
+
+    <div class="detail-page">
+        <!-- Imagem de fundo com efeito esbatido -->
+        <img src="engenheiroo.jpg" alt="Fundo estúdio" class="bg-image">
+        <div class="bg-overlay"></div>
+
+        <!-- Cabeçalho -->
+        <header class="top-banner">
+            <nav class="top-nav">
+                <a href="produtor.html" class="nav-btn">←</a>
+            </nav>
+
+            <div class="header-content">
+                <h1 class="detail-title">PRODUTOR ENGENHEIRO</h1>
+                <div class="title-divider"></div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Principal: Caixa de Vidro à esquerda + Carrossel à direita -->
+        <main class="detail-grid">
+            
+            <!-- Caixa de Vidro Fosco -->
+            <div class="glass-box">
+                <p>
+                    O Produtor Engenheiro domina a vertente técnica do estúdio, a engenharia de som, a mistura e a masterização. O seu trabalho foca-se em lapidar a identidade estética e a textura de cada faixa, esculpindo as frequências para garantir que a música soe da melhor forma.
+                </p>
+            </div>
+
+            <!-- Carrossel Interativo -->
+            <div class="carousel-wrapper">
+                <div class="carousel-controls">
+                    <!-- Seta Esquerda -->
+                    <button class="arrow-btn" id="prevBtn" aria-label="Produtor anterior">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10 6L4 12l6 6v-4h10v-4H10V6z"/>
+                        </svg>
+                    </button>
+
+                    <!-- Fotografia do Produtor -->
+                    <div class="producer-photo">
+                        <img id="producerImg" src="pedro.jpg" alt="Pedro Joaquim Borges">
+                    </div>
+
+                    <!-- Seta Direita -->
+                    <button class="arrow-btn" id="nextBtn" aria-label="Próximo produtor">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M14 6l6 6-6 6v-4H4v-4h10V6z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Legenda do Produtor -->
+                <p class="producer-caption" id="producerCaption">
+                    Pedro Joaquim Borges - produtor engenheiro de<br>mistura e masterização </p>
+                    
+            </div>
+
+        </main>
+         <script src="engenheiro.js"></script>
+    </div>
+</body>
+</html>
